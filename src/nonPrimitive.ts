@@ -47,6 +47,6 @@ const user: {
     age: 40
 };
 
-user.organization = "New Course Running";
+// user.organization = "New Course Running";
 
 console.log(user);
