@@ -22,3 +22,31 @@ let couple: [string, string] = ["Mama", "Mami"];
 let RatulNameAndRoll: [string, number] = ["Ratul", 76];
 
 let destination: [string, string, number] = ["Dhaka", "Mirpur", 76];
+
+
+
+// Reference type: object
+
+
+const user: {
+    // organization: "Next Six Months"; // value => type (Literal type) hisebe define korteche
+
+    readonly organization: string; // access modifier
+
+    firstName: string;
+    middleName?: string; // optional type (?)
+    lastName: string;
+    married: boolean;
+    age: number;
+} = {
+    organization: "Next Six Months",
+    firstName: "Ashraful",
+    middleName: "Islam",
+    lastName: "Ratul",
+    married: false,
+    age: 40
+};
+
+user.organization = "New Course Running";
+
+console.log(user);
